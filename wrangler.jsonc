@@ -1,0 +1,26 @@
+{
+  "name": "hosting",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+
+  // Database D1: tên binding PHẢI là "DB" vì code dùng env.DB
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "4c59f47b-663d-4998-b8ba-45c47e315031"
+    }
+  ],
+
+  // KV: code chấp nhận "SHOP_KV" hoặc "KV"
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "f8ead8e4d58946e8a5d30ae7a87e37c2"
+    }
+  ],
+
+  // Cron: đồng bộ đơn đại lý, gửi Discord đơn hoàn tất, dọn đơn cũ
+  "triggers": {
+    "crons": ["* * * * *"]
+  }
+}
